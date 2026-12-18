@@ -1,0 +1,21 @@
+{
+ "index": "main",
+ "documents": 18,
+ "chunks": 68,
+ "shape": [
+  68,
+  1024
+ ],
+ "build_s": 14.52,
+ "mean_chars": 136.36764705882354,
+ "max_chars": 356,
+ "model": {
+  "model_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+  "dim": 1024,
+  "n_params": 595776512,
+  "ftype": "Q8_0",
+  "n_ctx_train": 32768,
+  "build_info": "b13417-da7482f88",
+  "start_s": 1.14
+ }
+}

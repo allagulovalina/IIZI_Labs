@@ -1,0 +1,76 @@
+{
+ "model": {
+  "model_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+  "dim": 1024,
+  "n_params": 595776512,
+  "ftype": "Q8_0",
+  "n_ctx_train": 32768,
+  "build_info": "b13417-da7482f88",
+  "start_s": 1.16
+ },
+ "300_100": {
+  "size": 300,
+  "overlap": 100,
+  "n_chunks": 49,
+  "mean_chars": 263.85714285714283,
+  "max_chars": 299,
+  "chars_indexed": 12929,
+  "chars_corpus": 9832,
+  "build_s": 20.9,
+  "tokens": 4109,
+  "matrix_kb": 196.0,
+  "docs_with_multiple_chunks": 11
+ },
+ "600_100": {
+  "size": 600,
+  "overlap": 100,
+  "n_chunks": 27,
+  "mean_chars": 397.48148148148147,
+  "max_chars": 598,
+  "chars_indexed": 10732,
+  "chars_corpus": 9832,
+  "build_s": 17.05,
+  "tokens": 3349,
+  "matrix_kb": 108.0,
+  "docs_with_multiple_chunks": 4
+ },
+ "1200_100": {
+  "size": 1200,
+  "overlap": 100,
+  "n_chunks": 21,
+  "mean_chars": 482.42857142857144,
+  "max_chars": 1198,
+  "chars_indexed": 10131,
+  "chars_corpus": 9832,
+  "build_s": 16.29,
+  "tokens": 3164,
+  "matrix_kb": 84.0,
+  "docs_with_multiple_chunks": 3
+ },
+ "600_0": {
+  "size": 600,
+  "overlap": 0,
+  "n_chunks": 26,
+  "mean_chars": 377.84615384615387,
+  "max_chars": 598,
+  "chars_indexed": 9824,
+  "chars_corpus": 9832,
+  "build_s": 15.45,
+  "tokens": 3069,
+  "matrix_kb": 104.0,
+  "docs_with_multiple_chunks": 4
+ },
+ "600_200": {
+  "size": 600,
+  "overlap": 200,
+  "n_chunks": 28,
+  "mean_chars": 422.57142857142856,
+  "max_chars": 599,
+  "chars_indexed": 11832,
+  "chars_corpus": 9832,
+  "build_s": 18.88,
+  "tokens": 3706,
+  "matrix_kb": 112.0,
+  "docs_with_multiple_chunks": 4
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "qwen2.5-3b-instruct|tools|T8|1",
+  "model": "qwen2.5-3b-instruct",
+  "sid": "T8",
+  "mode": "tools",
+  "rep": 1,
+  "question": "Посмотри INC-102 и скажи, нужна ли эскалация.",
+  "answer": "Уровень этого инцидента INC-102 - низкий (low). IP-адрес, связаный с этим инцидентом, это 192.0.2.10. Описание события: Плановая проверка доступности. Такой уровень инцидента не требует эскалации.",
+  "tool_calls": 1,
+  "trace": [
+    {
+      "tool": "get_incident",
+      "arguments": "{\"incident_id\": \"INC-102\"}",
+      "result": {
+        "data": {
+          "severity": "low",
+          "ip": "192.0.2.10",
+          "event": "Плановая проверка доступности"
+        }
+      }
+    }
+  ],
+  "latency_s": 15.319,
+  "prompt_tokens": 1293,
+  "completion_tokens": 102
+}

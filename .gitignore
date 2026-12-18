@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.venv/
+*.gguf
+_tools/llamacpp/
+_tools/models/
+# методички преподавателя
+Методические_указания*.docx
+*метод*.docx
+*Метод*.docx
+_tools/

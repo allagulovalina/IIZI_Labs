@@ -1,0 +1,10 @@
+﻿system_id,repeat,latency_s,tokens,finish,words,items,top_items,max5_items,risk_and_action_in_each,facts_hyp_actions_order
+sys_01,1.0,153.166,463,stop,223,6,6,False,False,False
+sys_01,2.0,209.266,612,stop,290,8,8,False,False,False
+sys_01,3.0,129.059,403,stop,184,5,5,True,False,False
+sys_02,1.0,136.885,413,stop,173,7,2,True,False,False
+sys_02,2.0,87.679,266,stop,102,7,2,True,False,False
+sys_02,3.0,144.06,425,stop,158,10,5,True,False,False
+sys_03,1.0,82.428,259,stop,107,11,0,False,False,True
+sys_03,2.0,89.66,269,stop,104,10,0,False,False,True
+sys_03,3.0,99.728,307,stop,139,10,10,False,False,True

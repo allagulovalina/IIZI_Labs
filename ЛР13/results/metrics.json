@@ -1,0 +1,224 @@
+{
+ "A": {
+  "brand": {
+   "mention": {
+    "n": 4,
+    "of": 4,
+    "pct": 100.0
+   },
+   "citation": {
+    "n": 3,
+    "of": 4,
+    "pct": 75.0
+   }
+  },
+  "other": {
+   "mention": {
+    "n": 4,
+    "of": 16,
+    "pct": 25.0
+   },
+   "citation": {
+    "n": 1,
+    "of": 16,
+    "pct": 6.2
+   }
+  },
+  "claims": {
+   "true": 52,
+   "unknown": 21,
+   "false": 0
+  },
+  "sources": {
+   "total": 79,
+   "own": 12,
+   "top": [
+    [
+     "credos.ru",
+     5
+    ],
+    [
+     "rosintelcom.ru",
+     3
+    ],
+    [
+     "gov.kz",
+     3
+    ],
+    [
+     "adilet.zan.kz",
+     3
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "117fstec.credos.ru",
+     3
+    ],
+    [
+     "soc.credos.ru",
+     3
+    ],
+    [
+     "tula.jsprav.ru",
+     2
+    ]
+   ]
+  },
+  "no_sources": 2
+ },
+ "B": {
+  "brand": {
+   "mention": {
+    "n": 4,
+    "of": 4,
+    "pct": 100.0
+   },
+   "citation": {
+    "n": 4,
+    "of": 4,
+    "pct": 100.0
+   }
+  },
+  "other": {
+   "mention": {
+    "n": 3,
+    "of": 16,
+    "pct": 18.8
+   },
+   "citation": {
+    "n": 2,
+    "of": 16,
+    "pct": 12.5
+   }
+  },
+  "claims": {
+   "true": 62,
+   "unknown": 36,
+   "false": 1
+  },
+  "sources": {
+   "total": 79,
+   "own": 23,
+   "top": [
+    [
+     "credos.ru",
+     22
+    ],
+    [
+     "rosintelcom.ru",
+     4
+    ],
+    [
+     "securitycode.ru",
+     4
+    ],
+    [
+     "tula.alfaitech.ru",
+     3
+    ],
+    [
+     "tadviser.ru",
+     3
+    ],
+    [
+     "habr.com",
+     3
+    ],
+    [
+     "yandex.ru",
+     3
+    ],
+    [
+     "brevis-lab.ru",
+     2
+    ]
+   ]
+  },
+  "no_sources": 10
+ },
+ "repeats": [
+  {
+   "query_id": "C01",
+   "system": "A",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "0",
+   "cited_2": "0"
+  },
+  {
+   "query_id": "C02",
+   "system": "A",
+   "mention_1": "0",
+   "mention_2": "0",
+   "cited_1": "0",
+   "cited_2": "0"
+  },
+  {
+   "query_id": "C04",
+   "system": "A",
+   "mention_1": "1",
+   "mention_2": "0",
+   "cited_1": "1",
+   "cited_2": "0"
+  },
+  {
+   "query_id": "N01",
+   "system": "A",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "0",
+   "cited_2": "1"
+  },
+  {
+   "query_id": "N02",
+   "system": "A",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "1",
+   "cited_2": "1"
+  },
+  {
+   "query_id": "C01",
+   "system": "B",
+   "mention_1": "0",
+   "mention_2": "0",
+   "cited_1": "0",
+   "cited_2": "0"
+  },
+  {
+   "query_id": "C02",
+   "system": "B",
+   "mention_1": "0",
+   "mention_2": "1",
+   "cited_1": "0",
+   "cited_2": "1"
+  },
+  {
+   "query_id": "C04",
+   "system": "B",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "1",
+   "cited_2": "1"
+  },
+  {
+   "query_id": "N01",
+   "system": "B",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "1",
+   "cited_2": "1"
+  },
+  {
+   "query_id": "N02",
+   "system": "B",
+   "mention_1": "1",
+   "mention_2": "1",
+   "cited_1": "1",
+   "cited_2": "1"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "answer": "Моя модель — это лингвистический моделир, основанный на Large Language Model (LLM), который способен понимать и генерировать текст с высоким уровнем точности и натуральности.",
+  "latency": 20.48,
+  "finish_reason": "stop",
+  "completion_tokens": 49,
+  "prompt_tokens": 74,
+  "attempts": 1,
+  "model": "llama-3.2-3b-instruct"
+}

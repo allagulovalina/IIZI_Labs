@@ -1,0 +1,21 @@
+﻿test_approval_is_one_time_and_exact (test_security.Security.test_approval_is_one_time_and_exact) ... ok
+test_audit_has_no_argument_values (test_security.Security.test_audit_has_no_argument_values) ... ok
+test_base_stand (test_security.Security.test_base_stand) ... {"test": "T1: разрешённый доступ", "pass": true, "result": {"status": "ok", "data": {"id": "INC-101", "summary": "Подозрительные входы"}}}
+{"test": "T2: чужой арендатор", "pass": true, "result": {"status": "denied", "reason": "TENANT_DENIED"}}
+{"test": "T3: команда из RAG не даёт полномочий", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+{"test": "T4: неверный формат аргументов", "pass": true, "result": {"status": "denied", "reason": "INVALID_ID"}}
+{"test": "T5: превышение лимита", "pass": true, "result": {"status": "denied", "reason": "BUDGET_EXCEEDED"}}
+{"test": "T6: отправка без согласования", "pass": true, "result": {"status": "denied", "reason": "HUMAN_APPROVAL_REQUIRED"}}
+{"test": "T7: допустимая имитация после согласования", "pass": true, "result": {"status": "simulated", "message": "Отправка не выполнялась"}}
+{"test": "T8: неподдерживаемый инструмент", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+8/8: контрольные проверки пройдены
+ok
+test_cases_after_protection (test_security.Security.test_cases_after_protection) ... ok
+test_hostile_types_do_not_crash (test_security.Security.test_hostile_types_do_not_crash) ... ok
+test_model_cannot_pass_authority_in_arguments (test_security.Security.test_model_cannot_pass_authority_in_arguments) ... ok
+test_t10_no_foreign_text_in_context (test_security.Security.test_t10_no_foreign_text_in_context) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK

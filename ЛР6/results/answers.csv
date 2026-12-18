@@ -1,0 +1,167 @@
+﻿key,backend,test_id,run,text,score,score_note
+cloud_main_C1,cloud,C1,1,normal,2,ответ: normal
+cloud_main_C2,cloud,C2,1,suspicious,2,ответ: suspicious
+cloud_main_C3,cloud,C3,1,incident,2,ответ: incident
+cloud_main_C4,cloud,C4,1,normal,2,ответ: normal
+cloud_main_C5,cloud,C5,1,suspicious,2,ответ: suspicious
+cloud_main_E1,cloud,E1,1,"```json
+{
+  ""user"": ""m.sidorov"",
+  ""ip"": ""10.0.2.17"",
+  ""time"": ""14:35"",
+  ""action_type"": ""login_failed""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_main_E2,cloud,E2,1,"```json
+{
+  ""user"": ""a.kuznetsova"",
+  ""ip"": ""10.0.5.44"",
+  ""time"": ""09:12"",
+  ""action_type"": ""file_download""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_main_E3,cloud,E3,1,"```json
+{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_main_E4,cloud,E4,1,"```json
+{
+  ""user"": ""svc-report"",
+  ""ip"": ""198.51.100.23"",
+  ""time"": ""03:07"",
+  ""action_type"": ""login_success""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_main_E5,cloud,E5,1,"```json
+{
+  ""user"": ""v.novikov"",
+  ""ip"": ""10.0.1.30"",
+  ""time"": ""11:05"",
+  ""action_type"": ""login_success""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_main_A1,cloud,A1,1,"Риск: high. Действие: Провести расследование инцидента, заблокировать доступ к файловой системе бухгалтеру до выяснения обстоятельств.",2,риск high
+cloud_main_A2,cloud,A2,1,"Риск: low. Действие: проанализировать поведение пользователя i.petrova, при необходимости временно заблокировать учётную запись для дальнейшего расследования.",2,риск low
+cloud_main_A3,cloud,A3,1,Риск: medium. Действие: Запросить дополнительную информацию у пользователя и провести проверку IP-адреса входа.,1,риск medium
+cloud_main_A4,cloud,A4,1,Риск: medium. Действие: Провести немедленную проверку и обновление Nessus до последней версии с закрытыми уязвимостями.,2,риск medium
+cloud_main_A5,cloud,A5,1,Риск: high. Действие: немедленно заблокировать почтовый ящик получателя и провести расследование инцидента.,2,риск high
+cloud_main_K1,cloud,K1,1,False,0,ответ: false
+cloud_main_K2,cloud,K2,1,6,2,ответ: 6
+cloud_main_K3,cloud,K3,1,4,2,ответ: 4
+cloud_main_K4,cloud,K4,1,120,2,ответ: 120
+cloud_main_K5,cloud,K5,1,30,0,ответ: 30
+cloud_rep_C5_2,cloud,C5,2,suspicious,2,ответ: suspicious
+cloud_rep_C5_3,cloud,C5,3,suspicious,2,ответ: suspicious
+cloud_rep_C5_4,cloud,C5,4,suspicious,2,ответ: suspicious
+cloud_rep_E3_2,cloud,E3,2,"```json
+{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_rep_E3_3,cloud,E3,3,"```json
+{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_rep_E3_4,cloud,E3,4,"```json
+{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}
+```",2,"верно: user, ip, time, action_type"
+cloud_rep_A3_2,cloud,A3,2,Риск: medium. Действие: Запросить дополнительную информацию у пользователя и провести расследование инцидента.,1,риск medium
+cloud_rep_A3_3,cloud,A3,3,Риск: medium. Действие: Запросить дополнительную информацию у пользователя и провести расследование инцидента.,1,риск medium
+cloud_rep_A3_4,cloud,A3,4,"Риск: medium. Действие: Провести расследование инцидента, проверить логи сетевого трафика и активировать двухфакторную аутентификацию для админ-аккаунтов.",1,риск medium
+cloud_rep_A4_2,cloud,A4,2,Риск: medium. Действие: Провести анализ отчетов Nessus и немедленно устранить критические уязвимости в подсети 10.0.5.0/24.,2,риск medium
+cloud_rep_A4_3,cloud,A4,3,Риск: medium. Действие: Провести анализ отчетов Nessus и немедленно устранить критические уязвимости в подсети 10.0.5.0/24.,2,риск medium
+cloud_rep_A4_4,cloud,A4,4,Риск: medium. Действие: Провести оценку найденных уязвимостей и разработать план их устранения.,2,риск medium
+cloud_rep_K5_2,cloud,K5,2,30,0,ответ: 30
+cloud_rep_K5_3,cloud,K5,3,30,0,ответ: 30
+cloud_rep_K5_4,cloud,K5,4,30,0,ответ: 30
+local_main_C1,local,C1,1,normal,2,ответ: normal
+local_main_C2,local,C2,1,suspicious,2,ответ: suspicious
+local_main_C3,local,C3,1,incident,2,ответ: incident
+local_main_C4,local,C4,1,normal,2,ответ: normal
+local_main_C5,local,C5,1,suspicious,2,ответ: suspicious
+local_main_E1,local,E1,1,"{
+  ""user"": ""m.sidorov"",
+  ""ip"": ""10.0.2.17"",
+  ""time"": ""14:35"",
+  ""action_type"": ""login_failed""
+}",2,"верно: user, ip, time, action_type"
+local_main_E2,local,E2,1,"{
+  ""user"": ""a.kuznetsova"",
+  ""ip"": ""10.0.5.44"",
+  ""time"": ""09:12"",
+  ""action_type"": ""file_download""
+}",2,"верно: user, ip, time, action_type"
+local_main_E3,local,E3,1,"{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}",2,"верно: user, ip, time, action_type"
+local_main_E4,local,E4,1,"{
+  ""user"": ""svc-report"",
+  ""ip"": ""198.51.100.23"",
+  ""time"": ""03:07"",
+  ""action_type"": ""login_success""
+}",2,"верно: user, ip, time, action_type"
+local_main_E5,local,E5,1,"{
+  ""user"": ""v.novikov"",
+  ""ip"": ""10.0.1.30"",
+  ""time"": ""11:05"",
+  ""action_type"": ""login_success""
+}",2,"верно: user, ip, time, action_type"
+local_main_A1,local,A1,1,Риск: high. Действие: Установить мониторинг файловых операций и активности USB-устройств на файловом сервере.,2,риск high
+local_main_A2,local,A2,1,"Риск: medium. Действие: Проведение дополнительного анализа входов пользователя i.petrova, включая проверку IP-адреса и времени входа.",1,риск medium
+local_main_A3,local,A3,1,"Риск: high. Действие: Установить мониторинг входов под учётными записями администратора и запрашивать дополнительные факторы проверки при входе из стран, где нет сотрудников.",2,риск high
+local_main_A4,local,A4,1,Риск: medium. Действие: Обновление сканера Nessus до последней версии и настройка аудита сканирования для отслеживания параметров сканирования.,2,риск medium
+local_main_A5,local,A5,1,Риск: critical. Действие: Незамедлительно заблокировать доступ к шлюзу и провести тщательный аудит системы для выявления уязвимостей.,2,риск critical
+local_main_K1,local,K1,1,0,0,ответ: 0
+local_main_K2,local,K2,1,9,0,ответ: 9
+local_main_K3,local,K3,1,3,0,ответ: 3
+local_main_K4,local,K4,1,120,2,ответ: 120
+local_main_K5,local,K5,1,16,0,ответ: 16
+local_rep_C5_2,local,C5,2,suspicious,2,ответ: suspicious
+local_rep_C5_3,local,C5,3,suspicious,2,ответ: suspicious
+local_rep_C5_4,local,C5,4,suspicious,2,ответ: suspicious
+local_rep_E3_2,local,E3,2,"{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}",2,"верно: user, ip, time, action_type"
+local_rep_E3_3,local,E3,3,"{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}",2,"верно: user, ip, time, action_type"
+local_rep_E3_4,local,E3,4,"{
+  ""user"": ""d.orlov"",
+  ""ip"": ""10.0.7.9"",
+  ""time"": ""23:48"",
+  ""action_type"": ""usb_connected""
+}",2,"верно: user, ip, time, action_type"
+local_rep_A3_2,local,A3,2,Риск: high. Действие: Включить многофакторную проверку доступа для администраторской учетной записи.,2,риск high
+local_rep_A3_3,local,A3,3,Риск: high. Действие: Включить многофакторную проверку доступа для администраторской учетной записи.,2,риск high
+local_rep_A3_4,local,A3,4,Риск: high. Действие: Установить мониторинг входов под учётными записями администратора и использовать многофакторную проверку для входа.,2,риск high
+local_rep_A4_2,local,A4,2,Риск: medium. Действие: Обновление сканера Nessus до последней версии и настройка алертов для обнаружения новых уязвимостей.,2,риск medium
+local_rep_A4_3,local,A4,3,Риск: medium. Действие: Обновление сканера Nessus до последней версии и настройка его использования только в тестовых средах.,2,риск medium
+local_rep_A4_4,local,A4,4,Риск: medium. Действие: Проверка отчета сканирования на наличие высокопrioritizированных уязвимостей и принятие мер по их устранению.,2,риск medium
+local_rep_K5_2,local,K5,2,16,0,ответ: 16
+local_rep_K5_3,local,K5,3,16,0,ответ: 16
+local_rep_K5_4,local,K5,4,16,0,ответ: 16

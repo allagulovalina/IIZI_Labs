@@ -1,0 +1,6 @@
+# agent12_demo.py, policy.py и тесты — только стандартная библиотека Python 3.10+
+# для src/adapter_llm.py (реальная модель) и отчёта:
+openai
+numpy
+matplotlib
+python-docx

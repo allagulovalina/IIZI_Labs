@@ -1,0 +1,124 @@
+{
+ "base": "base_dense_600_100_k4",
+ "best": "rerank_dense_600_100_n12_k4",
+ "compromise": "dense_600_100_k2",
+ "combined_metrics": [
+  {
+   "experiment_id": "base_dense_600_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9458,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1766.45,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "bm25_600_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9375,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1894.85,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_1200_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.8792,
+   "recall": 0.975,
+   "hit": 0.975,
+   "ctx": 2414.05,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_300_100_k4",
+   "fact_cov": 0.975,
+   "mrr": 0.9375,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1079.35,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_600_0_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9,
+   "recall": 0.975,
+   "hit": 0.975,
+   "ctx": 1799.975,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_600_100_k2",
+   "fact_cov": 0.95,
+   "mrr": 0.9375,
+   "recall": 0.975,
+   "hit": 0.975,
+   "ctx": 922.15,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_600_100_k8",
+   "fact_cov": 1.0,
+   "mrr": 0.9458,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 3439.05,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "dense_600_200_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9271,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1905.575,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "hybrid_bm25_600_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9625,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1883.375,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "hybrid_tfidf_600_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.9875,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1872.4,
+   "t_rerank": 0.0
+  },
+  {
+   "experiment_id": "rerank_dense_600_100_n12_k4",
+   "fact_cov": 1.0,
+   "mrr": 1.0,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1898.775,
+   "t_rerank": 4.8972
+  },
+  {
+   "experiment_id": "rerank_hybrid_600_100_n12_k4",
+   "fact_cov": 1.0,
+   "mrr": 1.0,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1902.125,
+   "t_rerank": 4.9775
+  },
+  {
+   "experiment_id": "tfidf_600_100_k4",
+   "fact_cov": 1.0,
+   "mrr": 0.975,
+   "recall": 1.0,
+   "hit": 1.0,
+   "ctx": 1841.9,
+   "t_rerank": 0.0
+  }
+ ]
+}

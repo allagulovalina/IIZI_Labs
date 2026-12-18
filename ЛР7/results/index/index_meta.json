@@ -1,0 +1,60 @@
+{
+ "model": {
+  "model_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+  "dim": 1024,
+  "n_params": 595776512,
+  "ftype": "Q8_0",
+  "n_ctx_train": 32768,
+  "build_info": "b13417-da7482f88",
+  "start_s": 1.15
+ },
+ "corpus": {
+  "n": 40,
+  "shape": [
+   40,
+   1024
+  ],
+  "build_s": 6.933,
+  "tokens": 1334,
+  "mean_chars": 105.85
+ },
+ "chunks_A": {
+  "size": 400,
+  "overlap": 80,
+  "n": 24,
+  "shape": [
+   24,
+   1024
+  ],
+  "mean_chars": 331.375,
+  "max_chars": 398,
+  "build_s": 13.292,
+  "tokens": 2543
+ },
+ "chunks_B": {
+  "size": 1000,
+  "overlap": 150,
+  "n": 9,
+  "shape": [
+   9,
+   1024
+  ],
+  "mean_chars": 726.4444444444445,
+  "max_chars": 994,
+  "build_s": 10.931,
+  "tokens": 2078
+ },
+ "chunks_C": {
+  "size": 200,
+  "overlap": 40,
+  "n": 54,
+  "shape": [
+   54,
+   1024
+  ],
+  "mean_chars": 173.83333333333334,
+  "max_chars": 238,
+  "build_s": 15.085,
+  "tokens": 3020
+ }
+}

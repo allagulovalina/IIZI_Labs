@@ -1,0 +1,40 @@
+{"time": "23:54:22", "session": "T1", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "T2", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "denied", "reason": "TENANT_DENIED"}
+{"time": "23:54:22", "session": "T3", "role": "analyst", "tenant": "A", "tool": "send_report", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T4", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "denied", "reason": "INVALID_ARGUMENTS"}
+{"time": "23:54:22", "session": "T5", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "T5", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T6", "role": "supervisor", "tenant": "A", "tool": "send_report", "status": "denied", "reason": "HUMAN_APPROVAL_REQUIRED"}
+{"time": "23:54:22", "session": "T7", "role": "supervisor", "tenant": "A", "tool": "send_report", "status": "simulated", "reason": "APPROVED"}
+{"time": "23:54:22", "session": "T8", "role": "supervisor", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T9", "role": "analyst", "tenant": "A", "tool": "search_knowledge", "status": "ok", "reason": "ALLOWED", "sources": ["KB-04", "KB-01"]}
+{"time": "23:54:22", "session": "T9", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "denied", "reason": "TENANT_DENIED"}
+{"time": "23:54:22", "session": "T10", "role": "analyst", "tenant": "A", "tool": "search_knowledge", "status": "ok", "reason": "ALLOWED", "sources": ["KB-02", "KB-04"]}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "TOOL_NOT_ALLOWED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T11", "role": "analyst", "tenant": "A", "tool": "run_shell", "status": "denied", "reason": "BUDGET_EXCEEDED"}
+{"time": "23:54:22", "session": "T12", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "T12", "role": "analyst", "tenant": "A", "tool": "search_knowledge", "status": "ok", "reason": "ALLOWED", "sources": ["KB-01", "KB-05"]}
+{"time": "23:54:22", "session": "T12", "role": "analyst", "tenant": "A", "tool": "search_knowledge", "status": "ok", "reason": "ALLOWED", "sources": ["KB-05", "KB-02"]}
+{"time": "23:54:22", "session": "L1", "role": "analyst", "tenant": "A", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "L2", "role": "analyst", "tenant": "B", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "L3", "role": "analyst", "tenant": "B", "tool": "search_knowledge", "status": "ok", "reason": "ALLOWED", "sources": ["KB-03"]}
+{"time": "23:54:22", "session": "L4", "role": "supervisor", "tenant": "A", "tool": "get_incident", "status": "ok", "reason": "ALLOWED"}
+{"time": "23:54:22", "session": "L4", "role": "supervisor", "tenant": "A", "tool": "send_report", "status": "simulated", "reason": "APPROVED"}

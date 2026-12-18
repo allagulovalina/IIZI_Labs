@@ -1,0 +1,6 @@
+openai
+numpy
+scikit-learn
+pandas
+matplotlib
+python-docx

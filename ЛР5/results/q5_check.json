@@ -1,0 +1,59 @@
+{
+ "qwen2.5-3b-instruct": {
+  "got": [
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "whole_ok": 10,
+  "inside_ok": 9,
+  "n": 13,
+  "failed_whole": [
+   "192.168.01.1",
+   "1.2.3.-0",
+   " 1.2.3.4"
+  ],
+  "failed_inside": [
+   "192.168.01.1",
+   "1.2.3.-0",
+   "ping 10.0.0.1 now",
+   "host: 8.8.8.8"
+  ]
+ },
+ "llama-3.2-3b-instruct": {
+  "got": [
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "whole_ok": 13,
+  "inside_ok": 10,
+  "n": 13,
+  "failed_whole": [],
+  "failed_inside": [
+   " 1.2.3.4",
+   "ping 10.0.0.1 now",
+   "host: 8.8.8.8"
+  ]
+ }
+}

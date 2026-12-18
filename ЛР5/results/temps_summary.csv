@@ -1,0 +1,4 @@
+﻿level,temperature,n,distinct_answers,distinct_names,mean_chars,names
+низкая,0.0,5,1,1,64.0,PassMasterPro | PassMasterPro | PassMasterPro | PassMasterPro | PassMasterPro
+средняя,0.8,5,5,4,73.0,PasswordPro | GuardPass | PassMasterPro | PassMasterPro | PassGuard Master
+высокая,1.5,5,5,5,82.6,SecureGuard Pro | CyberKeyGuard | BitGuard Master | SecureMaster | PassGuard

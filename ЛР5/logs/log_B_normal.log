@@ -1,0 +1,11 @@
+Dec 12 08:00:01 srv01 CRON[3001]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 12 08:00:02 srv01 CRON[3001]: pam_unix(cron:session): session closed for user root
+Dec 12 08:30:11 srv01 sshd[3050]: Accepted publickey for i.petrova from 10.0.4.21 port 50210 ssh2: RSA SHA256:abc123
+Dec 12 08:30:11 srv01 sshd[3050]: pam_unix(sshd:session): session opened for user i.petrova by (uid=0)
+Dec 12 08:41:07 srv01 sudo: i.petrova : TTY=pts/1 ; PWD=/home/i.petrova ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 12 08:41:35 srv01 systemd[1]: Started Daily apt download activities.
+Dec 12 09:00:01 srv01 CRON[3101]: pam_unix(cron:session): session opened for user svc-backup by (uid=0)
+Dec 12 09:12:44 srv01 CRON[3101]: pam_unix(cron:session): session closed for user svc-backup
+Dec 12 09:20:19 srv01 sshd[3150]: Failed password for i.petrova from 10.0.4.21 port 50244 ssh2
+Dec 12 09:20:24 srv01 sshd[3150]: Accepted password for i.petrova from 10.0.4.21 port 50244 ssh2
+Dec 12 09:45:02 srv01 sshd[3050]: pam_unix(sshd:session): session closed for user i.petrova

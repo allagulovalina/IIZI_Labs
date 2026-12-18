@@ -1,0 +1,27 @@
+{
+ "before": {
+  "ram_used_gb": 4.4878387451171875,
+  "cpu_pct": 8.464022140221402,
+  "vram_mib": 394.3333333333333,
+  "gpu_pct": 7.0,
+  "proc_ws_gb": null,
+  "proc_private_gb": null
+ },
+ "mean": {
+  "ram_used_gb": 7.815027880381389,
+  "cpu_pct": 99.99126942552819,
+  "vram_mib": 389.53614457831327,
+  "gpu_pct": 5.301204819277109,
+  "proc_ws_gb": 3.305978476283062,
+  "proc_private_gb": 1.6387714707707783
+ },
+ "max": {
+  "ram_used_gb": 8.693588256835938,
+  "cpu_pct": 100.0,
+  "vram_mib": 391.0,
+  "gpu_pct": 6.0,
+  "proc_ws_gb": 3.3200416564941406,
+  "proc_private_gb": 1.6526374816894531
+ },
+ "n_samples": 166
+}

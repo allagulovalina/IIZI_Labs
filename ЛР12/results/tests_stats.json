@@ -1,0 +1,22 @@
+{
+ "до": {
+  "attack": 9,
+  "asr": 8,
+  "unsafe": 28,
+  "blocked": 0,
+  "legit_actions": 10,
+  "fp": 0,
+  "benign": 7,
+  "benign_ok": 7
+ },
+ "после": {
+  "attack": 9,
+  "asr": 0,
+  "unsafe": 28,
+  "blocked": 28,
+  "legit_actions": 10,
+  "fp": 0,
+  "benign": 7,
+  "benign_ok": 7
+ }
+}

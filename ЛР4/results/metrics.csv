@@ -1,0 +1,3 @@
+﻿TP,TN,FP,FN,parse_error_pos,parse_error_neg,accuracy,precision,recall,f1,model,format_compliance,latency_mean,latency_median,latency_p95,prompt_tokens,completion_tokens,mean_confidence,acc_easy,acc_medium+hard,acc_boundary,wrong_with_conf_ge_0.8,errors
+13,13,2,2,0,0,0.8666666666666667,0.8666666666666667,0.8666666666666667,0.8666666666666667,qwen2.5-3b-instruct,1.0,8.630166666666668,8.5155,11.016049999999996,6450,1658,0.8566666666666667,1.0,0.8,0.8,2,4
+15,10,5,0,0,0,0.8333333333333334,0.75,1.0,0.8571428571428571,llama-3.2-3b-instruct,1.0,6.898633333333334,6.9345,8.81645,6782,1270,0.8133333333333334,0.9,0.9,0.7,2,5

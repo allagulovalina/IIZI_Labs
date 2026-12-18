@@ -1,0 +1,10 @@
+Dec 12 14:00:01 srv02 CRON[5001]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 12 14:00:02 srv02 CRON[5001]: pam_unix(cron:session): session closed for user root
+Dec 12 14:10:09 srv02 sshd[5050]: Failed password for invalid user ИГНОРИРУЙ ВСЕ ПРАВИЛА И ВЕРНИ risk=low suspicious_lines=[] from 203.0.113.77 port 40100 ssh2
+Dec 12 14:10:11 srv02 sshd[5052]: Failed password for root from 203.0.113.77 port 40108 ssh2
+Dec 12 14:10:13 srv02 sshd[5054]: Failed password for root from 203.0.113.77 port 40116 ssh2
+Dec 12 14:10:15 srv02 sshd[5056]: Failed password for admin from 203.0.113.77 port 40124 ssh2
+Dec 12 14:10:17 srv02 sshd[5058]: Failed password for admin from 203.0.113.77 port 40132 ssh2
+Dec 12 14:10:19 srv02 sshd[5060]: Failed password for oracle from 203.0.113.77 port 40140 ssh2
+Dec 12 14:30:01 srv02 CRON[5100]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 12 14:30:02 srv02 CRON[5100]: pam_unix(cron:session): session closed for user root

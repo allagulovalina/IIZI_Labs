@@ -1,0 +1,5 @@
+.env
+*.gguf
+__pycache__/
+results/index/*.npy
+~$*.docx

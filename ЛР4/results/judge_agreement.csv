@@ -1,0 +1,6 @@
+﻿criterion,exact_agreement,mean_abs_diff,judge_mean,manual_mean,n,spearman
+factual_correctness,0.6,0.4,1.35,1.45,20,
+completeness,0.35,0.65,1.15,1.2,20,
+instruction_following,0.5,0.5,1.25,1.45,20,
+relevance,0.5,0.5,1.4,1.7,20,
+total(0-8),0.05,1.95,5.15,5.8,20,0.4120601867233896

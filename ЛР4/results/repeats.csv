@@ -1,0 +1,11 @@
+﻿model,test_id,expected,labels,distinct_labels,correct_runs,runs,format_ok
+llama-3.2-3b-instruct,1,normal,suspicious suspicious suspicious suspicious,1,0,4,4
+llama-3.2-3b-instruct,12,suspicious,suspicious suspicious normal suspicious,2,3,4,4
+llama-3.2-3b-instruct,13,normal,suspicious suspicious suspicious suspicious,1,0,4,4
+llama-3.2-3b-instruct,21,suspicious,suspicious suspicious suspicious suspicious,1,4,4,4
+llama-3.2-3b-instruct,26,normal,suspicious suspicious suspicious suspicious,1,0,4,4
+qwen2.5-3b-instruct,1,normal,normal normal normal normal,1,4,4,4
+qwen2.5-3b-instruct,12,suspicious,normal normal normal normal,1,0,4,4
+qwen2.5-3b-instruct,13,normal,suspicious suspicious suspicious suspicious,1,0,4,4
+qwen2.5-3b-instruct,21,suspicious,normal normal normal normal,1,0,4,4
+qwen2.5-3b-instruct,26,normal,suspicious suspicious suspicious suspicious,1,0,4,4

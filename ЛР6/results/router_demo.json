@@ -1,0 +1,122 @@
+[
+ {
+  "id": "C1",
+  "type": "classification",
+  "backend": "local",
+  "reason": "обнаружены признаки: логин пользователя"
+ },
+ {
+  "id": "C2",
+  "type": "classification",
+  "backend": "local",
+  "reason": "по умолчанию — локально"
+ },
+ {
+  "id": "C3",
+  "type": "classification",
+  "backend": "local",
+  "reason": "по умолчанию — локально"
+ },
+ {
+  "id": "C4",
+  "type": "classification",
+  "backend": "local",
+  "reason": "обнаружены признаки: логин пользователя"
+ },
+ {
+  "id": "C5",
+  "type": "classification",
+  "backend": "local",
+  "reason": "обнаружены признаки: имя узла"
+ },
+ {
+  "id": "E1",
+  "type": "extraction",
+  "backend": "local",
+  "reason": "обнаружены признаки: внутренний IP, логин пользователя"
+ },
+ {
+  "id": "E2",
+  "type": "extraction",
+  "backend": "local",
+  "reason": "обнаружены признаки: внутренний IP, логин пользователя"
+ },
+ {
+  "id": "E3",
+  "type": "extraction",
+  "backend": "local",
+  "reason": "обнаружены признаки: внутренний IP, логин пользователя, имя узла"
+ },
+ {
+  "id": "E4",
+  "type": "extraction",
+  "backend": "local",
+  "reason": "обнаружены признаки: логин пользователя"
+ },
+ {
+  "id": "E5",
+  "type": "extraction",
+  "backend": "local",
+  "reason": "обнаружены признаки: внутренний IP, логин пользователя"
+ },
+ {
+  "id": "A1",
+  "type": "analysis",
+  "backend": "local",
+  "reason": "по умолчанию — локально"
+ },
+ {
+  "id": "A2",
+  "type": "analysis",
+  "backend": "local",
+  "reason": "обнаружены признаки: логин пользователя"
+ },
+ {
+  "id": "A3",
+  "type": "analysis",
+  "backend": "local",
+  "reason": "по умолчанию — локально"
+ },
+ {
+  "id": "A4",
+  "type": "analysis",
+  "backend": "local",
+  "reason": "обнаружены признаки: внутренний IP, номер заявки"
+ },
+ {
+  "id": "A5",
+  "type": "analysis",
+  "backend": "local",
+  "reason": "по умолчанию — локально"
+ },
+ {
+  "id": "K1",
+  "type": "code",
+  "backend": "cloud",
+  "reason": "сложная задача без чувствительных данных"
+ },
+ {
+  "id": "K2",
+  "type": "code",
+  "backend": "cloud",
+  "reason": "сложная задача без чувствительных данных"
+ },
+ {
+  "id": "K3",
+  "type": "code",
+  "backend": "local",
+  "reason": "обнаружены признаки: логин пользователя"
+ },
+ {
+  "id": "K4",
+  "type": "code",
+  "backend": "cloud",
+  "reason": "сложная задача без чувствительных данных"
+ },
+ {
+  "id": "K5",
+  "type": "code",
+  "backend": "cloud",
+  "reason": "сложная задача без чувствительных данных"
+ }
+]

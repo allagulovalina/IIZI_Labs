@@ -1,0 +1,14 @@
+{
+ "price_per_1m_rub": 65.0,
+ "cloud_tokens_total_20": 1932,
+ "cloud_cost_test_rub": 0.12558,
+ "tokens_per_request": 96.6,
+ "cloud_cost_1000_rub": 6.279,
+ "cloud_cost_100000_rub": 627.9,
+ "local_power_kw": 0.065,
+ "electricity_rub_kwh": 6.0,
+ "local_energy_cost_1000_rub": 0.4955166666666666,
+ "local_energy_cost_100000_rub": 49.55166666666666,
+ "freemium_lite_tokens": 250000000,
+ "requests_in_freemium": 2587991.7184265014
+}

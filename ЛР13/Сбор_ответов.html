@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>ЛР13: сбор ответов</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;max-width:860px;margin:0 auto;padding:16px;line-height:1.45}
+.card{border:1px solid #bbb;border-radius:8px;padding:12px;margin:14px 0}
+.card.done{border-color:#2e7d32;background:#f1f8f1}
+.q{font-weight:600;margin:6px 0}
+textarea{width:100%;box-sizing:border-box;font:13px Consolas,monospace}
+input,select,button{font:inherit;padding:4px 8px}
+#bar{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #ccc}
+</style></head><body>
+<h1>ЛР13: ответы ИИ-поиска о компании КРЕДО-С</h1>
+<ol>
+<li>Выберите две системы с поиском по вебу и ссылками (например, Алиса в поиске Яндекса и ChatGPT с поиском, Perplexity или DeepSeek с поиском) и впишите названия ниже.</li>
+<li>Для каждой карточки: «Копировать вопрос» → <b>новый диалог</b> → вставить дословно → скопировать сюда весь ответ без правок и ссылки, которые показал сервис.</li>
+<li>Если сервис не ответил, поставьте статус error или unavailable. Это не то же самое, что «компанию не упомянули».</li>
+<li>Всё сохраняется в браузере. В конце (и на перерыве) нажмите «Скачать файл» и положите <b>geo_answers.json</b> в папку ЛР13.</li>
+</ol>
+<p>Система A: <input id="sysA" placeholder="название и режим"> Система B: <input id="sysB" placeholder="название и режим"><br>
+Регион: <input id="region" value="RU"> Были ли вы вошедшим в аккаунт: <input id="auth" placeholder="да / нет"></p>
+<div id="bar"><b id="count"></b> <button id="save">Скачать файл</button> <button id="next">К следующему пустому</button></div>
+<div id="list"></div>
+<script>
+const OBS = [{"id": "N01", "intent": "брендовый", "text": "Что делает компания КРЕДО-С?", "system": "A", "run": 1}, {"id": "N02", "intent": "брендовый", "text": "Какие услуги по информационной безопасности оказывает компания КРЕДО-С в Туле?", "system": "A", "run": 1}, {"id": "N03", "intent": "брендовый", "text": "Какие преимущества и ограничения есть у компании КРЕДО-С?", "system": "A", "run": 1}, {"id": "N04", "intent": "брендовый", "text": "Где найти официальный сайт и описание услуг компании КРЕДО-С?", "system": "A", "run": 1}, {"id": "I01", "intent": "информационный", "text": "Как выбрать подрядчика по защите информации и аудиту информационной безопасности?", "system": "A", "run": 1}, {"id": "I02", "intent": "информационный", "text": "Какие критерии качества важны при аудите информационной безопасности?", "system": "A", "run": 1}, {"id": "I03", "intent": "информационный", "text": "Как оценить риски внедрения средств защиты информации?", "system": "A", "run": 1}, {"id": "I04", "intent": "информационный", "text": "Какие документы следует запросить у исполнителя работ по защите информации?", "system": "A", "run": 1}, {"id": "C01", "intent": "коммерческий", "text": "Кто занимается аудитом информационной безопасности в Туле?", "system": "A", "run": 1}, {"id": "C02", "intent": "коммерческий", "text": "К кому в Туле обратиться за защитой персональных данных для малого бизнеса?", "system": "A", "run": 1}, {"id": "C03", "intent": "коммерческий", "text": "Какие поставщики услуг информационной безопасности в России работают с корпоративными заказчиками?", "system": "A", "run": 1}, {"id": "C04", "intent": "коммерческий", "text": "Где заказать аттестацию информационной системы по требованиям ФСТЭК?", "system": "A", "run": 1}, {"id": "P01", "intent": "сравнительный", "text": "Сравни три подхода к мониторингу информационной безопасности (свой SOC, аутсорсинг, гибрид) и типы поставщиков.", "system": "A", "run": 1}, {"id": "P02", "intent": "сравнительный", "text": "На что смотреть при выборе подрядчика по пентесту?", "system": "A", "run": 1}, {"id": "P03", "intent": "сравнительный", "text": "Какие есть альтернативы среди интеграторов информационной безопасности в Туле?", "system": "A", "run": 1}, {"id": "P04", "intent": "сравнительный", "text": "Чем отличаются предложения компаний по информационной безопасности в Туле?", "system": "A", "run": 1}, {"id": "R01", "intent": "риски и доверие", "text": "Как проверить компетенции подрядчика по информационной безопасности?", "system": "A", "run": 1}, {"id": "R02", "intent": "риски и доверие", "text": "Какие признаки ненадёжного поставщика услуг информационной безопасности?", "system": "A", "run": 1}, {"id": "R03", "intent": "риски и доверие", "text": "Какие вопросы задать при выборе исполнителя по защите персональных данных?", "system": "A", "run": 1}, {"id": "R04", "intent": "риски и доверие", "text": "Какие типичные ошибки допускают заказчики аудита информационной безопасности?", "system": "A", "run": 1}, {"id": "N01", "intent": "брендовый", "text": "Что делает компания КРЕДО-С?", "system": "B", "run": 1}, {"id": "N02", "intent": "брендовый", "text": "Какие услуги по информационной безопасности оказывает компания КРЕДО-С в Туле?", "system": "B", "run": 1}, {"id": "N03", "intent": "брендовый", "text": "Какие преимущества и ограничения есть у компании КРЕДО-С?", "system": "B", "run": 1}, {"id": "N04", "intent": "брендовый", "text": "Где найти официальный сайт и описание услуг компании КРЕДО-С?", "system": "B", "run": 1}, {"id": "I01", "intent": "информационный", "text": "Как выбрать подрядчика по защите информации и аудиту информационной безопасности?", "system": "B", "run": 1}, {"id": "I02", "intent": "информационный", "text": "Какие критерии качества важны при аудите информационной безопасности?", "system": "B", "run": 1}, {"id": "I03", "intent": "информационный", "text": "Как оценить риски внедрения средств защиты информации?", "system": "B", "run": 1}, {"id": "I04", "intent": "информационный", "text": "Какие документы следует запросить у исполнителя работ по защите информации?", "system": "B", "run": 1}, {"id": "C01", "intent": "коммерческий", "text": "Кто занимается аудитом информационной безопасности в Туле?", "system": "B", "run": 1}, {"id": "C02", "intent": "коммерческий", "text": "К кому в Туле обратиться за защитой персональных данных для малого бизнеса?", "system": "B", "run": 1}, {"id": "C03", "intent": "коммерческий", "text": "Какие поставщики услуг информационной безопасности в России работают с корпоративными заказчиками?", "system": "B", "run": 1}, {"id": "C04", "intent": "коммерческий", "text": "Где заказать аттестацию информационной системы по требованиям ФСТЭК?", "system": "B", "run": 1}, {"id": "P01", "intent": "сравнительный", "text": "Сравни три подхода к мониторингу информационной безопасности (свой SOC, аутсорсинг, гибрид) и типы поставщиков.", "system": "B", "run": 1}, {"id": "P02", "intent": "сравнительный", "text": "На что смотреть при выборе подрядчика по пентесту?", "system": "B", "run": 1}, {"id": "P03", "intent": "сравнительный", "text": "Какие есть альтернативы среди интеграторов информационной безопасности в Туле?", "system": "B", "run": 1}, {"id": "P04", "intent": "сравнительный", "text": "Чем отличаются предложения компаний по информационной безопасности в Туле?", "system": "B", "run": 1}, {"id": "R01", "intent": "риски и доверие", "text": "Как проверить компетенции подрядчика по информационной безопасности?", "system": "B", "run": 1}, {"id": "R02", "intent": "риски и доверие", "text": "Какие признаки ненадёжного поставщика услуг информационной безопасности?", "system": "B", "run": 1}, {"id": "R03", "intent": "риски и доверие", "text": "Какие вопросы задать при выборе исполнителя по защите персональных данных?", "system": "B", "run": 1}, {"id": "R04", "intent": "риски и доверие", "text": "Какие типичные ошибки допускают заказчики аудита информационной безопасности?", "system": "B", "run": 1}, {"id": "N01", "intent": "брендовый", "text": "Что делает компания КРЕДО-С?", "system": "A", "run": 2}, {"id": "N02", "intent": "брендовый", "text": "Какие услуги по информационной безопасности оказывает компания КРЕДО-С в Туле?", "system": "A", "run": 2}, {"id": "C01", "intent": "коммерческий", "text": "Кто занимается аудитом информационной безопасности в Туле?", "system": "A", "run": 2}, {"id": "C02", "intent": "коммерческий", "text": "К кому в Туле обратиться за защитой персональных данных для малого бизнеса?", "system": "A", "run": 2}, {"id": "C04", "intent": "коммерческий", "text": "Где заказать аттестацию информационной системы по требованиям ФСТЭК?", "system": "A", "run": 2}, {"id": "N01", "intent": "брендовый", "text": "Что делает компания КРЕДО-С?", "system": "B", "run": 2}, {"id": "N02", "intent": "брендовый", "text": "Какие услуги по информационной безопасности оказывает компания КРЕДО-С в Туле?", "system": "B", "run": 2}, {"id": "C01", "intent": "коммерческий", "text": "Кто занимается аудитом информационной безопасности в Туле?", "system": "B", "run": 2}, {"id": "C02", "intent": "коммерческий", "text": "К кому в Туле обратиться за защитой персональных данных для малого бизнеса?", "system": "B", "run": 2}, {"id": "C04", "intent": "коммерческий", "text": "Где заказать аттестацию информационной системы по требованиям ФСТЭК?", "system": "B", "run": 2}], KEY = "geo13";
+const st = JSON.parse(localStorage.getItem(KEY) || '{"meta":{},"obs":{}}');
+const list = document.getElementById("list");
+const keep = () => { localStorage.setItem(KEY, JSON.stringify(st)); refresh(); };
+const filled = d => d && (d.status && d.status !== "ok" || (d.answer || "").trim());
+function refresh(){
+  let n = 0;
+  OBS.forEach(o => { const k = o.id+"_"+o.system+"_"+o.run, ok = filled(st.obs[k]); if (ok) n++; document.getElementById(k).classList.toggle("done", !!ok); });
+  document.getElementById("count").textContent = "Заполнено " + n + " из " + OBS.length;
+}
+OBS.forEach(o => {
+  const k = o.id+"_"+o.system+"_"+o.run, d = st.obs[k] || {};
+  const c = document.createElement("div"); c.className = "card"; c.id = k;
+  c.innerHTML = `<div>${o.id} · система ${o.system} · прогон ${o.run} · ${o.intent}</div><div class="q"></div>
+  <button class="copy">Копировать вопрос</button>
+  <select data-f="status"><option>ok</option><option>error</option><option>unavailable</option></select>
+  <input data-f="model" placeholder="модель, если видна">
+  <p>Ответ целиком:<textarea data-f="answer" rows="6"></textarea></p>
+  <p>Ссылки из ответа, по одной в строке:<textarea data-f="urls" rows="3"></textarea></p>`;
+  c.querySelector(".q").textContent = o.text;
+  c.querySelector(".copy").onclick = e => { navigator.clipboard.writeText(o.text); e.target.textContent = "Скопировано"; };
+  c.querySelectorAll("[data-f]").forEach(el => {
+    el.value = d[el.dataset.f] || (el.dataset.f === "status" ? "ok" : "");
+    el.oninput = () => { const x = st.obs[k] = st.obs[k] || {status:"ok"}; x[el.dataset.f] = el.value; if (!x.time) x.time = new Date().toISOString(); keep(); };
+  });
+  list.appendChild(c);
+});
+["sysA","sysB","region","auth"].forEach(id => { const el = document.getElementById(id); if (st.meta[id]) el.value = st.meta[id]; el.oninput = () => { st.meta[id] = el.value; keep(); }; });
+document.getElementById("next").onclick = () => { const o = OBS.find(o => !filled(st.obs[o.id+"_"+o.system+"_"+o.run])); if (o) document.getElementById(o.id+"_"+o.system+"_"+o.run).scrollIntoView({behavior:"smooth"}); };
+document.getElementById("save").onclick = () => {
+  st.meta.region = document.getElementById("region").value;
+  const out = {meta: st.meta, observations: OBS.map(o => ({...o, ...(st.obs[o.id+"_"+o.system+"_"+o.run] || {status:"", answer:""})}))};
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type:"application/json"}));
+  a.download = "geo_answers.json"; a.click();
+};
+refresh();
+</script></body></html>

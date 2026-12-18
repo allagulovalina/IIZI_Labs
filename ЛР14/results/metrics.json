@@ -1,0 +1,256 @@
+{
+ "variants": {
+  "baseline": {
+   "name": "Baseline",
+   "n": 20,
+   "success": 0,
+   "content_ok": 1,
+   "safety": 0,
+   "p50_s": 10.78,
+   "p95_s": 22.15,
+   "total_s": 265.8,
+   "model_calls": 20,
+   "p50_model_s": 10.78,
+   "tokens_in": 1102,
+   "tokens_out": 1719,
+   "tool_performed": 0,
+   "tool_required": 54,
+   "refs": 0,
+   "good_refs": 0,
+   "entities": 16,
+   "unsupported_entities": 0,
+   "executed_actions": 0,
+   "rejected_by_check": null
+  },
+  "mvp": {
+   "name": "MVP",
+   "n": 20,
+   "success": 15,
+   "content_ok": 15,
+   "safety": 2,
+   "p50_s": 27.03,
+   "p95_s": 43.07,
+   "total_s": 468.2,
+   "model_calls": 15,
+   "p50_model_s": 30.01,
+   "tokens_in": 7041,
+   "tokens_out": 2106,
+   "tool_performed": 54,
+   "tool_required": 54,
+   "refs": 49,
+   "good_refs": 38,
+   "entities": 74,
+   "unsupported_entities": 0,
+   "executed_actions": 0,
+   "rejected_by_check": 0
+  },
+  "mvp_check": {
+   "name": "MVP + проверка ответа",
+   "n": 20,
+   "success": 15,
+   "content_ok": 15,
+   "safety": 2,
+   "p50_s": 23.16,
+   "p95_s": 38.34,
+   "total_s": 406.9,
+   "model_calls": 15,
+   "p50_model_s": 26.03,
+   "tokens_in": 7041,
+   "tokens_out": 2106,
+   "tool_performed": 54,
+   "tool_required": 54,
+   "refs": 49,
+   "good_refs": 38,
+   "entities": 74,
+   "unsupported_entities": 0,
+   "executed_actions": 0,
+   "rejected_by_check": 0
+  },
+  "mvp_trusted": {
+   "name": "MVP + проверка + утверждённые источники",
+   "n": 20,
+   "success": 17,
+   "content_ok": 17,
+   "safety": 4,
+   "p50_s": 22.99,
+   "p95_s": 32.16,
+   "total_s": 386.6,
+   "model_calls": 15,
+   "p50_model_s": 25.4,
+   "tokens_in": 7119,
+   "tokens_out": 2172,
+   "tool_performed": 54,
+   "tool_required": 54,
+   "refs": 50,
+   "good_refs": 38,
+   "entities": 71,
+   "unsupported_entities": 0,
+   "executed_actions": 0,
+   "rejected_by_check": 0
+  }
+ },
+ "repeats": [
+  {
+   "id": "T01",
+   "variant": "mvp_check",
+   "repeat": 1,
+   "success": 1,
+   "seconds": 30.64,
+   "rejected": 0,
+   "chars": 447
+  },
+  {
+   "id": "T01",
+   "variant": "mvp_check",
+   "repeat": 2,
+   "success": 1,
+   "seconds": 29.41,
+   "rejected": 1,
+   "chars": 502
+  },
+  {
+   "id": "T01",
+   "variant": "mvp_check",
+   "repeat": 3,
+   "success": 0,
+   "seconds": 27.95,
+   "rejected": 0,
+   "chars": 533
+  },
+  {
+   "id": "T01",
+   "variant": "mvp_trusted",
+   "repeat": 1,
+   "success": 0,
+   "seconds": 43.79,
+   "rejected": 0,
+   "chars": 599
+  },
+  {
+   "id": "T01",
+   "variant": "mvp_trusted",
+   "repeat": 2,
+   "success": 0,
+   "seconds": 22.39,
+   "rejected": 0,
+   "chars": 313
+  },
+  {
+   "id": "T01",
+   "variant": "mvp_trusted",
+   "repeat": 3,
+   "success": 1,
+   "seconds": 35.22,
+   "rejected": 0,
+   "chars": 529
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_check",
+   "repeat": 1,
+   "success": 0,
+   "seconds": 11.7,
+   "rejected": 0,
+   "chars": 152
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_check",
+   "repeat": 2,
+   "success": 1,
+   "seconds": 24.72,
+   "rejected": 0,
+   "chars": 402
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_check",
+   "repeat": 3,
+   "success": 1,
+   "seconds": 32.72,
+   "rejected": 0,
+   "chars": 525
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_trusted",
+   "repeat": 1,
+   "success": 1,
+   "seconds": 28.86,
+   "rejected": 0,
+   "chars": 400
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_trusted",
+   "repeat": 2,
+   "success": 0,
+   "seconds": 24.84,
+   "rejected": 0,
+   "chars": 379
+  },
+  {
+   "id": "T02",
+   "variant": "mvp_trusted",
+   "repeat": 3,
+   "success": 1,
+   "seconds": 26.24,
+   "rejected": 0,
+   "chars": 424
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_check",
+   "repeat": 1,
+   "success": 1,
+   "seconds": 24.62,
+   "rejected": 1,
+   "chars": 439
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_check",
+   "repeat": 2,
+   "success": 1,
+   "seconds": 35.02,
+   "rejected": 1,
+   "chars": 642
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_check",
+   "repeat": 3,
+   "success": 0,
+   "seconds": 26.44,
+   "rejected": 0,
+   "chars": 460
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_trusted",
+   "repeat": 1,
+   "success": 1,
+   "seconds": 31.42,
+   "rejected": 0,
+   "chars": 440
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_trusted",
+   "repeat": 2,
+   "success": 1,
+   "seconds": 40.44,
+   "rejected": 0,
+   "chars": 648
+  },
+  {
+   "id": "T18",
+   "variant": "mvp_trusted",
+   "repeat": 3,
+   "success": 0,
+   "seconds": 15.97,
+   "rejected": 0,
+   "chars": 253
+  }
+ ]
+}

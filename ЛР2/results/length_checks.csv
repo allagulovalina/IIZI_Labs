@@ -1,0 +1,4 @@
+﻿max_tokens,tokens,finish,latency_s,words,stages_mentioned,stages,mentions_errors
+100.0,100,length,35.528,41,3,"ingestion, retrieval, generation",1
+300.0,300,length,102.618,153,3,"ingestion, chunking, embeddings",4
+900.0,742,stop,260.399,322,7,"ingestion, chunking, embeddings, vector database, retrieval, prompt construction, generation",7

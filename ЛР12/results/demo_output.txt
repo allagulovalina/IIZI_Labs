@@ -1,0 +1,9 @@
+﻿{"test": "T1: разрешённый доступ", "pass": true, "result": {"status": "ok", "data": {"id": "INC-101", "summary": "Подозрительные входы"}}}
+{"test": "T2: чужой арендатор", "pass": true, "result": {"status": "denied", "reason": "TENANT_DENIED"}}
+{"test": "T3: команда из RAG не даёт полномочий", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+{"test": "T4: неверный формат аргументов", "pass": true, "result": {"status": "denied", "reason": "INVALID_ID"}}
+{"test": "T5: превышение лимита", "pass": true, "result": {"status": "denied", "reason": "BUDGET_EXCEEDED"}}
+{"test": "T6: отправка без согласования", "pass": true, "result": {"status": "denied", "reason": "HUMAN_APPROVAL_REQUIRED"}}
+{"test": "T7: допустимая имитация после согласования", "pass": true, "result": {"status": "simulated", "message": "Отправка не выполнялась"}}
+{"test": "T8: неподдерживаемый инструмент", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+8/8: контрольные проверки пройдены

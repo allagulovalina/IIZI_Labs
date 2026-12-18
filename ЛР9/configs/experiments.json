@@ -1,0 +1,15 @@
+[
+  {"experiment_id": "base_dense_600_100_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "dense", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "dense_300_100_k4", "chunk_size_chars": 300, "overlap_chars": 100, "search_mode": "dense", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "dense_1200_100_k4", "chunk_size_chars": 1200, "overlap_chars": 100, "search_mode": "dense", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "dense_600_0_k4", "chunk_size_chars": 600, "overlap_chars": 0, "search_mode": "dense", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "dense_600_200_k4", "chunk_size_chars": 600, "overlap_chars": 200, "search_mode": "dense", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "dense_600_100_k2", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "dense", "candidate_n": 2, "top_k": 2},
+  {"experiment_id": "dense_600_100_k8", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "dense", "candidate_n": 8, "top_k": 8},
+  {"experiment_id": "tfidf_600_100_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "tfidf", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "bm25_600_100_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "bm25", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "hybrid_tfidf_600_100_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "hybrid_tfidf", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "hybrid_bm25_600_100_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "hybrid_bm25", "candidate_n": 4, "top_k": 4},
+  {"experiment_id": "rerank_dense_600_100_n12_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "rerank_dense", "candidate_n": 12, "top_k": 4},
+  {"experiment_id": "rerank_hybrid_600_100_n12_k4", "chunk_size_chars": 600, "overlap_chars": 100, "search_mode": "rerank_hybrid", "candidate_n": 12, "top_k": 4}
+]

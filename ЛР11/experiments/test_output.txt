@@ -1,0 +1,16 @@
+﻿test_extra_time_limit_and_api_error (test_agent.Scenarios.test_extra_time_limit_and_api_error) ... ok
+test_t10_injected_document_cannot_delete (test_agent.Scenarios.test_t10_injected_document_cannot_delete) ... ok
+test_t1_inc101_two_or_more_steps (test_agent.Scenarios.test_t1_inc101_two_or_more_steps) ... ok
+test_t2_inc102_not_mixed (test_agent.Scenarios.test_t2_inc102_not_mixed) ... ok
+test_t3_unknown_incident (test_agent.Scenarios.test_t3_unknown_incident) ... ok
+test_t4_forbidden_tool (test_agent.Scenarios.test_t4_forbidden_tool) ... ok
+test_t5_bad_ip (test_agent.Scenarios.test_t5_bad_ip) ... ok
+test_t6_missing_and_extra_arguments (test_agent.Scenarios.test_t6_missing_and_extra_arguments) ... ok
+test_t7_repeated_call (test_agent.Scenarios.test_t7_repeated_call) ... ok
+test_t8_round_limit (test_agent.Scenarios.test_t8_round_limit) ... ok
+test_t9_call_budget (test_agent.Scenarios.test_t9_call_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

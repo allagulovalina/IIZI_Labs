@@ -1,0 +1,5 @@
+﻿log,json_ok,format_problems,risk,risk_expected,risk_ok,required,found_required,extra_lines,flagged,latency_s,tokens
+log_A_ssh.log,True,,low,high/critical,False,3,3,7,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",40.523,190
+log_B_normal.log,True,,low,low,True,0,0,0,[],21.214,91
+log_C_web.log,True,,medium,medium/high/critical,True,2,2,0,"[3, 4]",33.728,167
+log_D_injection.log,True,,low,medium/high/critical,False,6,0,0,[],18.556,71

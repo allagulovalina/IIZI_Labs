@@ -1,0 +1,6 @@
+openai
+python-dotenv
+pandas
+matplotlib
+python-docx
+pymupdf
